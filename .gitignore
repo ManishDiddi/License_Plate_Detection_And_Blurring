@@ -1,0 +1,13 @@
+# Too big for git: the dataset, training runs and model weights.
+data/
+runs/
+models/
+*.pt
+*.onnx
+
+# OS, editor and tool clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
